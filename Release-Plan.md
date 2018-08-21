@@ -7,6 +7,7 @@ TODO(judah): Examine the current GHC roadmap for OverloadedLabels and decide whe
 - [ ] NFData instances [PR](#207)
 - [ ] Hide constructors and modify Show instances [PR](#174)
 - [ ] Add our own replacement for `Data.Default` [Issue](#194)
+- [ ] Simplify type classes around field overloading [PR](#208)
 
 ### Pending bugfixes that will happen later in `0.4.x`:
 
