@@ -13,5 +13,6 @@ The next major release will be `0.4`.  This is already going to be a breaking ch
 - [ ] Handle non-capitalized enum values [Issue](#152)
 
 ### Pending changes for `0.5.x`:
+(This release is not yet scheduled.)
 
 - [ ] Stop generating the `*_Fields.hs` modules.
