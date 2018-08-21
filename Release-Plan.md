@@ -2,12 +2,12 @@ The next major release will be `0.4`.  This is already going to be a breaking ch
 
 ### Pending changes for `0.4.0.0`:
 
-- [ ] NFData instances [PR](#207)
-- [ ] Hide constructors and modify Show instances [PR](#174)
-- [ ] Add our own replacement for `Data.Default` [Issue](#194)
-- [ ] Simplify type classes around field overloading [PR](#208)
+- [ ] NFData instances [PR](../../prs/#207)
+- [ ] Hide constructors and modify Show instances [PR](../../pull/#174)
+- [ ] Add our own replacement for `Data.Default` [Issue](../../pull/#194)
+- [ ] Simplify type classes around field overloading [PR](../../issues/#208)
 
 ### Pending bugfixes that will happen later in `0.4.x`:
 
 - [ ] Cannot handle enum variants that begin with non-constructor identifiers [Issue](#199)
-- [ ] Handle non-capitalized enum values [Issue](#152)
+- [ ] Handle non-capitalized enum values [Issue](../../issues/#152)
