@@ -8,7 +8,8 @@ The next major release will be `0.4`.  This is already going to be a breaking ch
 - [ ] Simplify type classes around field overloading [PR](../pull/208)
 - [ ] Update changelogs from `0.3.*` release [PR](../pull/4648)
 
-### Pending bugfixes that will happen later in `0.4.x`:
+### Pending changes that will happen later in `0.4.x`:
 
 - [ ] Cannot handle enum variants that begin with non-constructor identifiers [Issue](../issues/199)
 - [ ] Handle non-capitalized enum values [Issue](../issues/152)
+- [ ] Merge `proto-lens-combinators` (or something similar) into the `proto-lens` package
