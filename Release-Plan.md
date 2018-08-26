@@ -2,10 +2,10 @@ The next major release will be `0.4`.  This is already going to be a breaking ch
 
 ### Pending changes for `0.4.0.0`:
 
-- [ ] NFData instances [PR](../pull/207)
+- [x] NFData instances [PR](../pull/207)
 - [ ] Hide constructors and modify Show instances [PR](../pull/174)
 - [ ] Add our own replacement for `Data.Default` [Issue](../pull/210)
-- [ ] Simplify type classes around field overloading [PR](../pull/208)
+- [x] Simplify type classes around field overloading [PR](../pull/208)
 - [ ] Update changelogs from `0.3.*` release [PR](../pull/4648)
 
 ### Pending changes that will happen later in `0.4.x`:
