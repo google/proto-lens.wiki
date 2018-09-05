@@ -52,3 +52,7 @@ Any previous code that tries to build a protobuf message with `Data.Default.Clas
 ### Command line flags
 
 Direct users of `protoc-gen-haskell` (such as Bazel build rules) should change `--no-reexports` flag to `--no-runtime`.
+
+### Generated Instances
+
+`proto-lens-protoc` now generates an explicit `NFData` instance for each protocol buffer message type.  Any previously-added (orphan) instances of `NFData` should be removed.
