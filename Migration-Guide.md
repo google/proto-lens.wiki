@@ -48,4 +48,7 @@ Any previous code that tries to build a protobuf message with `Data.Default.Clas
    import Data.ProtoLens (encodeMessage, ...)
    import Data.ProtoLens.Default (def)
    ```
-   
+
+### Command line flags
+
+Direct users of `protoc-gen-haskell` (such as Bazel build rules) should change `--no-reexports` flag to `--no-runtime`.
