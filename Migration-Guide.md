@@ -49,6 +49,25 @@ Any previous code that tries to build a protobuf message with `Data.Default.Clas
    import Data.ProtoLens.Default (def)
    ```
 
+### Data Constructors
+
+Starting in `v0.4`, record constructors and raw record fields are no longer exported from generated modules.
+
+For example, previously it was possible to construct a message with something like:
+```
+Foo { _Foo'bar = ..., _Foo'baz=...}
+```
+
+In v0.4, you should use the generated lenses, for example, either
+```
+defMessage & bar .~ ... & .~ baz .~ ...
+```
+or, with the `OverloadedLabels` extension: 
+```
+defMessage & #bar .~ ... & #baz .~ ...
+```
+
+
 ### Command line flags
 
 Direct users of `protoc-gen-haskell` (such as Bazel build rules) should change `--no-reexports` flag to `--no-runtime`.
@@ -56,3 +75,5 @@ Direct users of `protoc-gen-haskell` (such as Bazel build rules) should change `
 ### Generated Instances
 
 `proto-lens-protoc` now generates an explicit `NFData` instance for each protocol buffer message type.  Any previously-added (orphan) instances of `NFData` should be removed.
+
+Additionally, the `Show` instance has been changed to use `showMessageShort` rather than displaying the raw constructors.  Note that, like `showMessageShort`, it omits any fields which are set to the default values.
