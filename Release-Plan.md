@@ -1,13 +1,4 @@
-The next major release will be `0.4`.  This is already going to be a breaking change due to the `proto-lens-protoc` package reorganization, so we'll try to get several breaking changes in at once.
-
-### Pending changes for `0.4.0.0`:
-
-- [x] NFData instances [PR](../pull/207)
-- [x] Hide constructors and modify Show instances [PR](../pull/174)
-- [x] Add our own replacement for `Data.Default` [Issue](../pull/210)
-- [x] Simplify type classes around field overloading [PR](../pull/208)
-- [x] Update changelogs from `0.3.*` release [PR](../pull/213)
-- [ ] Update descriptor protos [PR](../pull/217)
+The most recent major release was proto-lens-0.4.0.0.
 
 ### Pending changes that will happen later in `0.4.x`:
 
